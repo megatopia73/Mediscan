@@ -1,0 +1,5 @@
+{
+  "name": "MediScan AI",
+  "description": "An AI-powered application for preliminary disease identification using image recognition. Utilizes Gemini Vision capabilities to analyze medical images and provide educational insights with strict medical disclaimers.",
+  "requestFramePermissions": []
+}
